@@ -1,1 +1,1 @@
-Welcome to the Historify wiki!
+# Welcome to the Historify wiki!
